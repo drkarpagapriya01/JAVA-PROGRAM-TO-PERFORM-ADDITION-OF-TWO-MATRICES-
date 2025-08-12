@@ -62,11 +62,40 @@ o After finishing, click File > Exit to close Eclipse IDE.
 
 
 ## PROGRAM:
+```
+package array ;
+public class matrixadd{
+
+public static void main(String args[]){
+
+int a[][]={{1,3,4},{2,4,5},{3,4,2}};
+
+int b[][]={{2,1,3},{2,1,4},{1,3,2}};
+
+int c[][]=new int[3][3];
+
+for(int i=0;i<3;i++){
+
+for(int j=0;j<3;j++){
+
+c[i][j]=a[i][j]+b[i][j]; 
+
+System.out.print(c[i][j]+" ");
+
+}
+
+System.out.println();
+
+}
+
+}
+}
+```
 
 ## OUTPUT:
-
+<img width="1680" height="1050" alt="Screenshot 2025-08-12 at 3 16 29 PM" src="https://github.com/user-attachments/assets/5735b9c6-3467-458b-a2bd-fed6c9631a54" />
 ## RESULT:
 
-Thus, the program addition of two matrices using a Java program is developed, and the output is verified. 
+Thus, the addition of two matrices using a Java program is developed, and the output is verified. 
 
 
